@@ -1,14 +1,14 @@
 # Documentation #
 
-- [CrabIR: Crab Intermediate Representation](https://github.com/seahorn/crab/wiki/CrabIR.md)
+- [CrabIR: Crab Intermediate Representation](https://github.com/seahorn/crab/wiki/CrabIR)
 
-- [Concrete Semantics for CrabIR](https://github.com/seahorn/crab/wiki/CrabIRSem.md)
+- [Concrete Semantics for CrabIR](https://github.com/seahorn/crab/wiki/CrabIRSem)
 
-- [Crab Architecture](https://github.com/seahorn/crab/wiki/CrabArchitecture.md)
+- [Crab Architecture](https://github.com/seahorn/crab/wiki/CrabArchitecture)
 
-- [Available Abstract Domains](https://github.com/seahorn/crab/wiki/CrabDomains.md)
+- [Available Abstract Domains](https://github.com/seahorn/crab/wiki/CrabDomains)
 
-- [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstraction.md)
+- [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstractions)
 
 # Licenses #
 
@@ -30,14 +30,14 @@ either of the Crab codebase.
 
 # How-To # 
 
-- [How-to add a new abstract domain](https://github.com/seahorn/crab/wiki/HowToAddNewDomain.md)
-- [How-to use C++ API to write a CrabIR program and run analysis](https://github.com/seahorn/crab/wiki/HowToUseC++API.md)
+- [How-to add a new abstract domain](https://github.com/seahorn/crab/wiki/HowToAddNewDomain)
+- [How-to use C++ API to write a CrabIR program and run analysis](https://github.com/seahorn/crab/wiki/HowToUseC++API)
 
 
 # Reading #
 
 - [All Patrick Cousot's publications](https://cs.nyu.edu/~pcousot/COUSOTpapers.shtml) 
 - [A great tutorial about Abstract Interpretation by A. Mine](https://hal.sorbonne-universite.fr/hal-01657536/document)
-- [List of papers explaining the theory behind Crab implementation](https://github.com/seahorn/crab/wiki/CrabPapers.md)
+- [List of papers explaining the theory behind Crab implementation](https://github.com/seahorn/crab/wiki/CrabPapers)
 
 
