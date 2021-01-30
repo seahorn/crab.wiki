@@ -10,23 +10,7 @@
 
 - [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstractions)
 
-# Licenses #
-
-- Some files (those components originally from Ikos) have a [NOSA license](https://github.com/seahorn/crab/blob/master/IKOS_LICENSE.pdf).  These files with NOSA license has a header mentioning the conditions of the license so they are easy to identify.
-
-- These two files  [here](https://github.com/seahorn/crab/tree/master/include/crab/domains/graphs/util) are licensed by 
-
-```
-MiniSat -- Copyright (c) 2003-2006, Niklas Een, Niklas Sorensson
-```
-
-- The rest of files have [Apache 2.0 license](https://github.com/seahorn/crab/blob/master/LICENSE).
-
-
-Crab can optionally download some external packages such as Apron,
-Elina, Boxes but they are not considered part of Crab codebase.
-Finally, Crab uses [GMP](https://gmplib.org/) but GMP is not part
-either of the Crab codebase.
+- [Licenses](https://github.com/seahorn/crab/wiki/Licenses) 
 
 # How-To # 
 
