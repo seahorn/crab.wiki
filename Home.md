@@ -30,9 +30,9 @@ either of the Crab codebase.
 
 # How-To # 
 
-- [How-to add a new abstract domain](https://github.com/seahorn/crab/wiki/HowToAddNewDomain)
 - [How-to use C++ API to write a CrabIR program and run analysis](https://github.com/seahorn/crab/wiki/HowToUseC++API)
-
+- [How-to add a new abstract domain](https://github.com/seahorn/crab/wiki/HowToAddNewDomain)
+- [How-to add new tests](https://github.com/seahorn/crab/wiki/HowToAddTests)
 
 # Reading #
 
