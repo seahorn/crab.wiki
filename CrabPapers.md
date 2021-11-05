@@ -31,3 +31,5 @@
   Cousot in these two papers: [JLP'92](https://cs.nyu.edu/~pcousot/COUSOTpapers/JLP92.shtml) and [ASE'99](https://cs.nyu.edu/~pcousot/COUSOTpapers/ASE-99.shtml) (section 4).
 
 - For the top-down interprocedural analysis the closest reference I think it would be [this](http://cliplab.org/papers/fixpt-javabytecode-FTfJP07.pdf). 
+
+- The paper [(PDF)](https://jorgenavas.github.io/papers/rbmm-VSTTE21.pdf) that describes CrabIR, the Crab Intermediate Representation.
