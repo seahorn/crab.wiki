@@ -32,4 +32,5 @@
 
 - For the top-down interprocedural analysis the closest reference I think it would be [this](http://cliplab.org/papers/fixpt-javabytecode-FTfJP07.pdf). 
 
-- The paper [(PDF)](https://jorgenavas.github.io/papers/rbmm-VSTTE21.pdf) that describes CrabIR, the Crab Intermediate Representation.
+- The paper "Abstract Interpretation of LLVM with a
+Region-Based Memory Model" by A.Gurfinkel and J. A. Navas [(PDF)](https://jorgenavas.github.io/papers/rbmm-VSTTE21.pdf) that describes CrabIR, the Crab Intermediate Representation.
