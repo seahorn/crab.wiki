@@ -7,7 +7,7 @@
   play a major role in the efficiency of binary operations such as
   join, meet, widening and narrowing.
    
-- The computation of weak topological orderings (`iterators/wto.hpp`). "Efficient chaotic iteration strategies with widenings" [(PDF)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.8183&rep=rep1&type=pdf) by F. Bourdoncle. The paper describes a recursive algorithm. We implemented a non-recursive algorithm to avoid stack overflows.
+- The computation of weak topological orderings (`iterators/wto.hpp`). "Efficient chaotic iteration strategies with widenings" [(PDF)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.89.8183&rep=rep1&type=pdf) by F. Bourdoncle. The paper describes a recursive algorithm. We implemented a non-recursive version to avoid stack overflows.
 
 - The fixpoint algorithm (`iterators/interleaved_fixpoint_iterator.hpp`). "Localizing widening and narrowing" [(PDF)](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.640.3838) by G. Amato and F. Scozzari.
 
