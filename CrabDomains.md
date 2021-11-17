@@ -13,7 +13,7 @@ The table shows for each domain its complexity and its expresiveness by showing 
 |boxes     | O(2^j) (*)   | \\/ (lb1 <= x1 <= ub1 /\ ... /\ lbn <= xn <= ubn) |
 
 
-**n** is the number of program variables and **j** is the number of join operations.
+**n** is the number of program variables and **j** is the number of join operations (typically from confluence points in the CFG).
 
 lb, ub, lb1, ... , lbn, ub1, ..., ubn, k, c1, c2, ..., cn are numbers
 
