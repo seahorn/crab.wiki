@@ -10,15 +10,15 @@ The table shows for each domain its complexity and its expresiveness by showing 
 |zones     | O(n^3)       | c1 * x - c2 * y <= k  where c1,c2 \in {0,1}    |
 |octagons  | O(n^3)       | c1 * x - c2 * y <=k  where  c1,c2 \in {-1,0,1} | 
 |polyhedra | O(2^n)       | c1 * x1 + c2 * x2 + ... + cn*xn <= k | 
-|boxes     | O(2^b) (*)   | \\/ (lb1 <= x1 <= ub1 /\ ... /\ lbn <= xn <= ubn) |
+|boxes     | O(2^j) (*)   | \\/ (lb1 <= x1 <= ub1 /\ ... /\ lbn <= xn <= ubn) |
 
 
-**n** is the number of program variables and **b** is the number of program branches.
+**n** is the number of program variables and **j** is the number of join operations.
 
 lb, ub, lb1, ... , lbn, ub1, ..., ubn, k, c1, c2, ..., cn are numbers
 
 x, y, x1, ... , xn are program variables
 
-(*) The boxes domain can add mores splits (disjunctions) apart from branches (due to joins). For instance, for boolean operators (or and xor), multiplication, etc.
+(*) The boxes domain can add mores splits (disjunctions) apart from joins. For instance, for boolean operators (or and xor), multiplication, etc.
 
 Note from the above list, intervals and dis-int are **non-relational** domains. Boxes can be also considered non-relational but it can infer implications between variables of the form (`k1 <= x <= k2 => k3 <= y <= k4`) where `=>` is logical implication. The rest of the domains are **relational**. 
