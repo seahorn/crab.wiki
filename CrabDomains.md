@@ -20,3 +20,5 @@ lb, ub, lb1, ... , lbn, ub1, ..., ubn, k, c1, c2, ..., cn are numbers
 x, y, x1, ... , xn are program variables
 
 (*) The boxes domain can add mores splits (disjunctions) apart from branches (due to joins). For instance, for boolean operators (or and xor), multiplication, etc.
+
+Note from the above list, intervals and dis-int are **non-relational** domains. Boxes can be also considered non-relational but it infer implications between variables of the form (`k1 <= x <= k2 => k3 <= y <= k4`) where `=>` is logical implication. The rest of the domains are relational. 
