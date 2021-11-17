@@ -1,2 +1,22 @@
-A list with all domains and a brief description is coming
-soon.
+The following table summarizes the most commonly used abstract domains in Crab. 
+The table shows for each domain its complexity and its expresiveness by showing the kind of constraints that it can represent.
+
+
+| Domain | Complexity     | Template      |
+|--------- |--------------|---------------|
+|intervals | O(n)         | lb <= x <= ub  |
+| dis-int  | O(n)         | lb1 <= x <= ub1 \\/ lb2 <= x <= ub2 \\/ ... \\/ lbn <= x <= ubn where ub1 < lb2 /\ ... /\ ubn-1 < lbn | 
+| term(intervals) | O(n^2) | x = f(y1,...,yn) /\ lb <= x <= ub where f is an uninterpreted function |
+|zones     | O(n^3)       | c1 * x - c2 * y <= k  where c1,c2 \in {0,1}    |
+|octagons  | O(n^3)       | c1 * x - c2 * y <=k  where  c1,c2 \in {-1,0,1} | 
+|polyhedra | O(2^n)       | c1 * x1 + c2 * x2 + ... + cn*xn <= k | 
+|boxes     | O(2^b) (*)   | \\/ (lb1 <= x1 <= ub1 /\ ... /\ lbn <= xn <= ubn) |
+
+
+**n** is the number of program variables and **b** is the number of program branches.
+
+lb, ub, lb1, ... , lbn, ub1, ..., ubn, k, c1, c2, ..., cn are numbers
+
+x, y, x1, ... , xn are program variables
+
+(*) The boxes domain can add mores splits (disjunctions) apart from branches (due to joins). For instance, for boolean operators (or and xor), multiplication, etc.
