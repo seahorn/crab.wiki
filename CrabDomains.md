@@ -15,9 +15,9 @@ The table shows for each domain its complexity and its expresiveness by showing 
 
 **n** is the number of program variables and **j** is the number of join operations (typically from confluence points in the CFG).
 
-lb, ub, lb1, ... , lbn, ub1, ..., ubn, k, c1, c2, ..., cn are numbers
+`lb`, `ub`, `lb1, ... , lbn`, `ub1, ..., ubn`, `k`, `c1`, `c2`, ..., `cn` are numbers
 
-x, y, x1, ... , xn are program variables
+`x`, `y`, `x1, ... , xn` are program variables
 
 (*) The boxes domain can add mores splits (disjunctions) apart from joins. For instance, for boolean operators (or and xor), multiplication, etc.
 
