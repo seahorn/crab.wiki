@@ -21,4 +21,4 @@ The table shows for each domain its complexity and its expresiveness by showing 
 
 (*) The boxes domain can add mores splits (disjunctions) apart from joins. For instance, for boolean operators (or and xor), multiplication, etc.
 
-Note from the above list, intervals and dis-int are **non-relational** domains. Boxes can be also considered non-relational but it can infer implications between variables of the form (`k1 <= x <= k2 => k3 <= y <= k4`) where `=>` is logical implication. The rest of the domains are **relational**. 
+Note from the above list, interval and dis-interval are **non-relational** domains. Boxes can be also considered non-relational but it can infer implications between variables of the form (`k1 <= x <= k2 => k3 <= y <= k4`) where `=>` is logical implication. The rest of the domains are **relational**. 
