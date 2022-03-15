@@ -24,9 +24,9 @@ ghost variable created by another domain, modularity can be
 broken. Whenever the domain that created a ghost variable renames it
 with another ghost variable (this can happen during binary operations
 such as join, meet, etc) the simpler domain that uses that ghost
-variable needs to be notified.  One way of doing this is by heavily use
+variable needs to be notified.  One way of doing this is by heavily using
 the abstract `rename` operation which is implemented by all the Crab
-abstract domains. At each binary lattice operation, the domain that
+abstract domains. At each binary operation, the domain that
 creates ghost variables generates a new map from program variables to
 their ghost variables and communicate recursively to all its dependent
 domains by calling `rename`. Unfortunately, this operation can be very
@@ -95,6 +95,6 @@ Found this [paper](https://hal.inria.fr/hal-02378809/document) titled
 Chevalier and Jerome Feret published in VMCAI 2020. In this work,
 authors address exactly the same problem described above and provide a
 clean and elegant way to deal with ghost variables by defining the
-Reduced Product with Ghost Variables. Authors reported 3x slowdown wrt
-to a baseline implementation that provided support for ghost variables
+Reduced Product with Ghost Variables. 
+Authors reported 3x slowdown wrt to a baseline implementation that provided support for ghost variables
 but in ad-hoc way.
