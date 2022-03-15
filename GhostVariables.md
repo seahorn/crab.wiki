@@ -24,7 +24,7 @@ ghost variable created by another domain, modularity can be
 broken. Whenever the domain that created a ghost variable renames it
 with another ghost variable (this can happen during binary operations
 such as join, meet, etc) the simpler domain that uses that ghost
-variable needs to notified.  One way of doing this is by heavily use
+variable needs to be notified.  One way of doing this is by heavily use
 the abstract `rename` operation which is implemented by all the Crab
 abstract domains. At each binary lattice operation, the domain that
 creates ghost variables generates a new map from program variables to
