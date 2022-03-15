@@ -35,7 +35,7 @@ Patricia trees do not implement this operation efficiently and their
 sharing properties can be completely destroyed if too many `rename`
 operations take place.
 
-## How Crab manage ghost variables ##
+## How Crab manages ghost variables ##
 
 Unfortunately, Crab does not provide one single method to create and
 maintain ghost variables that can be both modular and efficient. There
