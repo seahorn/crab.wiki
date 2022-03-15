@@ -10,6 +10,8 @@
 
 - [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstractions)
 
+- [Ghost variables](https://github.com/seahorn/crab/wiki/GhostVariables)
+
 - [Licenses](https://github.com/seahorn/crab/wiki/Licenses) 
 
 # How-To # 
