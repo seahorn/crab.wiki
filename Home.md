@@ -8,19 +8,20 @@
 
 - [Available Abstract Domains](https://github.com/seahorn/crab/wiki/CrabDomains)
 
-- [Tuning Abstract Domains Parameters](https://github.com/seahorn/crab/wiki/CrabDomainsParams)
- 
 - [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstractions)
-
-- [Ghost variables](https://github.com/seahorn/crab/wiki/GhostVariables)
 
 - [Licenses](https://github.com/seahorn/crab/wiki/Licenses) 
 
 # How-To # 
 
 - [How-to use C++ API to write a CrabIR program and run analysis](https://github.com/seahorn/crab/wiki/HowToUseC++API)
+
+# How-To (Only developers) # 
+
 - [How-to add a new abstract domain](https://github.com/seahorn/crab/wiki/HowToAddNewDomain)
 - [How-to add new tests](https://github.com/seahorn/crab/wiki/HowToAddTests)
+- [How-to tune abstract domains parameters](https://github.com/seahorn/crab/wiki/CrabDomainsParams)
+- [How-to manage ghost variables](https://github.com/seahorn/crab/wiki/GhostVariables)
 
 # Reading #
 
