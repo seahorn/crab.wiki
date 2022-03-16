@@ -94,4 +94,4 @@ authors address exactly the same problem described above and provide a
 clean and elegant way to deal with ghost variables by defining the
 Reduced Product with Ghost Variables. 
 Authors reported 3x slowdown wrt to a baseline implementation that provided support for ghost variables
-but in ad-hoc way.
+but in an ad-hoc way.
