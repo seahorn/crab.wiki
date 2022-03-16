@@ -1,4 +1,4 @@
-# Papers explaining the theory behind Crab Implementation #
+These papers explain the theory behind Crab implementation:
 
 - The implementation of functional maps (`domains/patricia_trees.hpp`) is based on "Fast Mergeable Integer Maps"
   [PDF](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.37.5452).

@@ -1,5 +1,3 @@
-# Ghost variables (Proposal) #
-
 __Ghost variables__ are variables that do not appear in the
 program. They are created dynamically (i.e., during the analysis) by
 abstract domains to express complex properties which typically help to

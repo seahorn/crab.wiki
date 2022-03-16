@@ -1,5 +1,3 @@
-# How-to add a new abstract domain #
-
 All abstract domains must derive from the `abstract_domain_api` class
 (`domains/abstract_domain.hpp`) and expose publicly all its public
 typedef's.

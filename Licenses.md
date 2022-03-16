@@ -1,5 +1,3 @@
-# Licenses #
-
 Unless said otherwise, all files have
 [Apache 2.0 license](https://github.com/seahorn/crab/blob/master/LICENSE). The exceptions are:
 

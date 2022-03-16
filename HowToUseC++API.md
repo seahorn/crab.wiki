@@ -1,7 +1,5 @@
-# C++ API Usage #
-
-Consider we want to perform static analysis on the following C-like
-program:
+This page shows an example of how to use C++ API. Consider we want to
+perform static analysis on the following C-like program:
 
 ```c
   int i,x,y;
