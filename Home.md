@@ -1,15 +1,10 @@
 # Documentation #
 
 - [CrabIR: Crab Intermediate Representation](https://github.com/seahorn/crab/wiki/CrabIR)
-
 - [Concrete Semantics for CrabIR](https://github.com/seahorn/crab/wiki/CrabIRSem)
-
 - [Crab Architecture](https://github.com/seahorn/crab/wiki/CrabArchitecture)
-
 - [Available Abstract Domains](https://github.com/seahorn/crab/wiki/CrabDomains)
-
 - [Abstractions for Memory Regions](https://github.com/seahorn/crab/wiki/CrabRegionAbstractions)
-
 - [Licenses](https://github.com/seahorn/crab/wiki/Licenses) 
 
 # How-To # 
