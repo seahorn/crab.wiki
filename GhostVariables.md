@@ -37,11 +37,8 @@ operations take place.
 
 ## How Crab manages ghost variables ##
 
-Unfortunately, Crab does not provide one single method to create and
-maintain ghost variables that can be both modular and efficient. There
-are, however, three different used approaches that work well together
-with the current set abstract domains provided by Crab and developers
-should be aware of:
+In Crab, we can provide three different strategies to manage ghost variables that 
+when uses with care it can ensure modularity without performance degradation: 
   
 1. Crab variable factory provides a method `get` that returns always
   the same variable for a given *fixed pair* of variable and
@@ -66,7 +63,7 @@ should be aware of:
   that this might change in the future and modularity in that case
   should be revisited.
   
-2. Avoid the use of ghost variables whenever possible. To help with
+2. [NOT IMPLEMENTED] Avoid the use of ghost variables whenever possible. To help with
   that, a Crab variable has a __normal type__ that represents the type
   of the variable as defined in the program CFG, and an __abstract
   type__ that represents the type as seen by the abstract
