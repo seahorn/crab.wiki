@@ -85,11 +85,10 @@ when uses with care it can ensure modularity without performance degradation:
   
 ## Other solutions ##
 
-Found this [paper](https://hal.inria.fr/hal-02378809/document) titled
-"Sharing Ghost Variables in a Collection of Abstract Domains" by Marc
-Chevalier and Jerome Feret published in VMCAI 2020. In this work,
-authors address exactly the same problem described above and provide a
-clean and elegant way to deal with ghost variables by defining the
-Reduced Product with Ghost Variables. 
-Authors reported 3x slowdown wrt to a baseline implementation that provided support for ghost variables
-but in an ad-hoc way.
+- [Sharing Ghost Variables in a Collection of Abstract Domains](https://hal.inria.fr/hal-02378809/document) by
+ Marc Chevalier and Jerome Feret published in VMCAI 2020. In this
+ work, authors address exactly the same problem described above and
+ provide a clean and elegant way to deal with ghost variables by
+ defining the __Reduced Product with Ghost Variables__.  Authors
+ reported 3x slowdown wrt to a baseline implementation that provided
+ support for ghost variables in a hacky way.
