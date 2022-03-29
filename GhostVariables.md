@@ -35,8 +35,8 @@ operations take place.
 
 ## How Crab manages ghost variables ##
 
-In Crab, we can provide three different strategies to manage ghost variables that 
-when uses with care it can ensure modularity without performance degradation: 
+In Crab, each abstract domain is responsible for its ghost variables. 
+There are currently two different strategies to manage ghost variables: 
   
 1. Crab variable factory provides a method `get` that returns always
   the same variable for a given *fixed pair* of variable and
@@ -61,27 +61,10 @@ when uses with care it can ensure modularity without performance degradation:
   that this might change in the future and modularity in that case
   should be revisited.
   
-2. [NOT IMPLEMENTED] Avoid the use of ghost variables whenever possible. To help with
-  that, a Crab variable has a __normal type__ that represents the type
-  of the variable as defined in the program CFG, and an __abstract
-  type__ that represents the type as seen by the abstract
-  domain. Initially, the normal and abstract types coincide but an
-  abstract domain can change the abstract type of a variable during
-  the analysis.
- 
-  For instance, the `Array Smashing` domain is a subdomain of the
-  `Array Adaptive` domain which in turn, it is a subdomain of the
-  `Region` domain. The `Array Smashing` domain only uses one
-  (numerical) ghost variable to represent the content of a whole
-  array. That ghost variable can be avoided if the `Region` domain
-  changes the abstract type of a region to an array and the `Array
-  Adaptive` domain changes the abstract type of an array to a scalar
-  type.
-    
-3. Keeping an internal map from program variables to ghost variables
+2. Each domain that uses ghost variables creates an internal map from program variables to its ghost variables
   and use abstract `rename` operation to communicate to other domains
-  changes in the ghost variables. This should be used when 1 and 2
-  cannot be used. 
+  changes in the ghost variables during binary operations (join, meet, widening, etc). 
+  This is an expensive approach as described above and therefore, it should be used when #1 is not an option.
   
 ## Other solutions ##
 
