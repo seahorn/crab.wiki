@@ -1,4 +1,4 @@
-The following table summarizes the most commonly used numerical abstract domains in Crab. 
+The following table summarizes the most commonly used **numerical** abstract domains in Crab. 
 The table shows for each numerical domain its complexity and its expresiveness by showing the kind of constraints that it can represent.
 
 
