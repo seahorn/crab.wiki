@@ -66,7 +66,7 @@ There are currently two different strategies to manage ghost variables:
   changes in the ghost variables during binary operations (join, meet, widening, etc). 
   This is an expensive approach as described above and therefore, it should be used when #1 is not an option.
   
-## Other solutions ##
+## Other known solutions ##
 
 - [Sharing Ghost Variables in a Collection of Abstract Domains](https://hal.inria.fr/hal-02378809/document) by
  Marc Chevalier and Jerome Feret published in VMCAI 2020. In this
