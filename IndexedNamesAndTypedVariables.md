@@ -46,5 +46,5 @@ domain assumes that all variables must be defined over mathematical
 integers. In this case, if a variable has a wrong type (e.g., a region
 or reference), things might work and no runtime error is
 reported. This is just simply because the abstract domain only uses
-the indexed variable name. This situation shouldn't be allowed. 
+the indexed variable name. Nevertheless, this situation shouldn't be allowed. 
 
