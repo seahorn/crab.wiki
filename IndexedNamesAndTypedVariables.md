@@ -23,7 +23,7 @@ a pointer (called references in Crab), or a region.
 
 ## Type Checking of the CFG and abstract transformers ##
 
-Both CrabIR CFGs and abstract transformers are defined over type variables. Crab has a
+Both CrabIR CFGs and abstract transformers are defined over typed variables. Crab has a
 simple algorithm that checks whether a CFG is well-typed. However, the
 CFG type-checker is bypassed when either an user calls directly
 abstract transformers via the C++ API or when an abstract domain calls
@@ -40,7 +40,7 @@ are numbers and instead, it just assumes that. Therefore, it's the
 responsability of the caller to make sure that abstract transformers
 are called with the expected types.
 
-*Warning*: note that some numerical abstract domains might completely
+**Warning**: note that some numerical abstract domains might completely
 ignore the type of a variable. This is possible, for instance, if the
 domain assumes that all variables must be defined over mathematical
 integers. In this case, if a variable has a wrong type (e.g., a region
