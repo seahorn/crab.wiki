@@ -23,7 +23,7 @@ a pointer (called references in Crab), or a region.
 
 ## Type Checking of the CFG and abstract transformers ##
 
-A CrabIR CFG is defined over variables (i.e., `variable`). Crab has a
+Both CrabIR CFGs and abstract transformers are defined over type variables. Crab has a
 simple algorithm that checks whether a CFG is well-typed. However, the
 CFG type-checker is bypassed when either an user calls directly
 abstract transformers via the C++ API or when an abstract domain calls
