@@ -18,7 +18,7 @@ program and run the analysis using the Zones domain.
 
 **Note**: the code has been simplified for presentation purposes and
 it might not compile like it is. Take a look at
-[this](https://github.com/seahorn/crab/blob/master/make/analysis.cpp) for
+[this](https://github.com/seahorn/crab/blob/master/external/analysis.cpp) for
 a real example.
 
 
