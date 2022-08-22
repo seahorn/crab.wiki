@@ -56,3 +56,8 @@ keep a relatively small the number of CrabIR statements. The
 
    Print the abstract state projected on variables `v1,...`
 
+- `var_packing_merge(v1,...)`
+
+   It has only meaning to the numerical variable packing domain. 
+   Merge all the variables into the same variable pack. 
+
