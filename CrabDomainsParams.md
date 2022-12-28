@@ -21,7 +21,6 @@ powerset.exact_meet: bool
 powerset.max_disjuncts: unsigned
 region.allocations_sites: bool
 region.deallocation: bool
-region.refine_uninitialized_regions: bool
 region.tag_analysis: bool
 region.is_dereferenceable: bool
 region.skip_unknown_regions: bool
@@ -33,5 +32,6 @@ oct.chrome_dijkstra: bool
 oct.widen_restabilize: bool
 oct.special_assign: bool
 oct.close_bounds_inline: bool
+fixed_tvpi.coefficients: list(unsigned)
 ```
 
