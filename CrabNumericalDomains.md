@@ -22,3 +22,10 @@ The table shows for each numerical domain its complexity and its expresiveness b
 (*) The boxes domain can add mores splits (disjunctions) apart from joins. For instance, for boolean operators (or and xor), multiplication, etc.
 
 Note from the above list, interval and dis-interval are **non-relational** domains. Boxes can be also considered non-relational but it can infer implications between variables of the form (`k1 <= x <= k2 => k3 <= y <= k4`) where `=>` is logical implication. The rest of the domains are **relational**. 
+
+### No support for floating point arithmetic ### 
+
+### Signedness and machine arithmetic ### 
+
+Crab numerical domains do not support unsigned comparisons. One solution is to convert unsigned comparisons into signed comparisons during the construction of CrabIR. This is what [clam](https://github.com/seahorn/clam) does when option `--crab-lower-unsigned-icmp` is enabled.
+Most numerical domains operate on mathematical integers so they assume that arithmetic operations cannot overflow. The only exception is the [wrapped interval](https://jorgenavas.github.io/papers/ACM-TOPLAS-wrapped.pdf) domain.
