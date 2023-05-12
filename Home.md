@@ -3,7 +3,7 @@
 - [CrabIR: Crab Intermediate Representation](https://github.com/seahorn/crab/wiki/CrabIR)
 - [Concrete Semantics for CrabIR](https://github.com/seahorn/crab/wiki/CrabIRSem)
 - [Crab Architecture](https://github.com/seahorn/crab/wiki/CrabArchitecture)
-- [Available Numerical Abstract Domains](https://github.com/seahorn/crab/wiki/CrabNumericalDomains)
+- [Numerical Abstract Domains](https://github.com/seahorn/crab/wiki/CrabNumericalDomains)
 - [Abstractions for Memory](https://github.com/seahorn/crab/wiki/CrabMemoryDomains)
 - [Indexed Variable Names and Typed Variables](https://github.com/seahorn/crab/wiki/IndexedNamesAndTypedVariables)
 - [Intrinsics](https://github.com/seahorn/crab/wiki/Intrinsics)
