@@ -29,6 +29,6 @@ Note from the above list, interval and dis-interval are **non-relational** domai
 
 Most numerical domains operate on mathematical integers so they assume that arithmetic operations cannot overflow. The only exception is the [wrapped interval](https://jorgenavas.github.io/papers/ACM-TOPLAS-wrapped.pdf) domain.
 
-### Signedness ## 
+### No support for unsigned comparisons ## 
 
 Crab numerical domains do not support unsigned comparisons. One solution is to convert unsigned comparisons into signed comparisons during the construction of CrabIR. This is what [clam](https://github.com/seahorn/clam) does when option `--crab-lower-unsigned-icmp` is enabled.
