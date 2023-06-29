@@ -15,7 +15,7 @@ These papers explain the theory behind Crab implementation:
 
   This paper presents a novel form for weighted graphs called _Split Normal Form_ (SNF). This representation avoids any relationship which can be deduced by interval reasoning. E.g., if `x<=5` and `y >= 10` then the constraint `y>=x` is redundant and it is not stored in the graph. As a result, the graphs tend to be less dense. Moreover, the performance of several graph representations are discussed and implemented: `domains/graphs/ht_graph.hpp` (hash-based graphs), `domains/graphs/pt_graph.hpp` (patricia-trees-based graphs), `domains/graphs/sparse_graph.hpp` (sparse graphs), and `domains/graphs/adapt_sgraph.hpp` (hybrid of dense and sparse adjacency lists)
 
-- This is the paper for the octagons domain (`domains/split_soct.hpp`). "A Fresh Look at Zones and Octagons" [(PDF)]() by G. Gange, J. A. Navas, P. Schachte, H. Sondergaard, and P. Stuckey. In TOPLAS Volume 43, Issue 3 September 2021.
+- This is the paper for the octagons domain (`domains/split_soct.hpp`). "A Fresh Look at Zones and Octagons" [(PDF)](https://jorgenavas.github.io/papers/ACM_TOPLAS_zones_octagons.pdf) by G. Gange, J. A. Navas, P. Schachte, H. Sondergaard, and P. Stuckey. In TOPLAS Volume 43, Issue 3 September 2021.
 
   This octagons implementation manipulates graphs in SNF. Therefore, it has the same benefits than the zones domain.
 
